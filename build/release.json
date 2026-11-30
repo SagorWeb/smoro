@@ -1,24 +1,24 @@
 {
   "version": "v1.0.0",
-  "build_number": 10309,
-  "released_at": "2026-11-30T13:30:36Z",
+  "build_number": 10310,
+  "released_at": "2026-11-30T14:20:11Z",
   "min_webmail_version": "v1.0.0",
-  "changelog": "https://github.com/SagorWeb/smoro/releases/tag/v1.0.0-10309",
+  "changelog": "https://github.com/SagorWeb/smoro/releases/tag/v1.0.0-10310",
   "mandatory": false,
   "clear_cache": false,
   "download": {
     "linux_amd64": {
-      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10309/sendmoro-linux-amd64.tar.gz",
-      "sha256": "70da143c5b60efd9779c6b5753703c7c2e86f3539358e7278942473fe033797f",
-      "signature": "eb786288bbd9a41d9ede97fc52e959d7c76a9f04ca8819891f4d5b41da5c3302cd50bee1345720603fa07a622a810a14a3e06f8c7e8f7805994ade0f5de1150f"
+      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10310/sendmoro-linux-amd64.tar.gz",
+      "sha256": "7e2e73a7c48a7acc39cfc3864d5c5dc01e0aae51746fa1dbc5fd9df369d6668f",
+      "signature": "a03287735e1852e182c225e8e4fc08528afa41cee48cf22386f6729d46349a084873a4c5add79b52a6334c06132480e29ef2dfb8bfb9b737b4acccdcc941a609"
     },
     "installer_linux_amd64": {
-      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10309/sendmoro-installer-linux-amd64.tar.gz",
-      "sha256": "e95f192d9c05e151588544013e93c7775a978467026a4c5e71f68cd5564d1ba7"
+      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10310/sendmoro-installer-linux-amd64.tar.gz",
+      "sha256": "47a806d550ef791e42efbfeae2dd8555c96db34c27b8cbe3e359cb2839b741f1"
     }
   },
   "sha256": {
-    "sendmoro-linux-amd64.tar.gz": "70da143c5b60efd9779c6b5753703c7c2e86f3539358e7278942473fe033797f",
-    "sendmoro-installer-linux-amd64.tar.gz": "e95f192d9c05e151588544013e93c7775a978467026a4c5e71f68cd5564d1ba7"
+    "sendmoro-linux-amd64.tar.gz": "7e2e73a7c48a7acc39cfc3864d5c5dc01e0aae51746fa1dbc5fd9df369d6668f",
+    "sendmoro-installer-linux-amd64.tar.gz": "47a806d550ef791e42efbfeae2dd8555c96db34c27b8cbe3e359cb2839b741f1"
   }
 }
