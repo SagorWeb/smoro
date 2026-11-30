@@ -1,24 +1,24 @@
 {
   "version": "v1.0.0",
-  "build_number": 10305,
-  "released_at": "2026-11-30T08:23:50Z",
+  "build_number": 10306,
+  "released_at": "2026-11-30T11:42:48Z",
   "min_webmail_version": "v1.0.0",
-  "changelog": "https://github.com/SagorWeb/smoro/releases/tag/v1.0.0-10305",
+  "changelog": "https://github.com/SagorWeb/smoro/releases/tag/v1.0.0-10306",
   "mandatory": false,
   "clear_cache": false,
   "download": {
     "linux_amd64": {
-      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10305/sendmoro-linux-amd64.tar.gz",
-      "sha256": "489281ef09665910d77fdd18f2fa8db9a4cb330a4dab209e9e7cfd93ff7f748b",
-      "signature": "8547500ec82e91c604eb5e0bd8d4a1699bbd87755544490bd0ca72ea8941728d660c71a040460d97e6d2fcd33bfc9bc1ac0967032709e707d35de40bafdeae09"
+      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10306/sendmoro-linux-amd64.tar.gz",
+      "sha256": "e1ed77573986fb104bf276a649afddf0b8399cf72ee3727535c3f8ecdfd04df3",
+      "signature": "c034e317c7dc541c92f66ef32a1fd47dc5fc43be3e5372117545d171e7a0fc2567f72e616a80223f9dd463d224f0ba37ebd64bac089de69b78b3e81c8c67a60a"
     },
     "installer_linux_amd64": {
-      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10305/sendmoro-installer-linux-amd64.tar.gz",
-      "sha256": "0ec071c915849b156d4b44b121bb27a4d8dd8067c4dbdf0d63dbf0eb41bc1479"
+      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10306/sendmoro-installer-linux-amd64.tar.gz",
+      "sha256": "9e70c027b231a784216337189221d2122dba0e93c689e380bd5f1ddaa3b3b898"
     }
   },
   "sha256": {
-    "sendmoro-linux-amd64.tar.gz": "489281ef09665910d77fdd18f2fa8db9a4cb330a4dab209e9e7cfd93ff7f748b",
-    "sendmoro-installer-linux-amd64.tar.gz": "0ec071c915849b156d4b44b121bb27a4d8dd8067c4dbdf0d63dbf0eb41bc1479"
+    "sendmoro-linux-amd64.tar.gz": "e1ed77573986fb104bf276a649afddf0b8399cf72ee3727535c3f8ecdfd04df3",
+    "sendmoro-installer-linux-amd64.tar.gz": "9e70c027b231a784216337189221d2122dba0e93c689e380bd5f1ddaa3b3b898"
   }
 }
