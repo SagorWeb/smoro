@@ -1,24 +1,24 @@
 {
   "version": "v1.0.0",
-  "build_number": 10307,
-  "released_at": "2026-11-30T12:29:16Z",
+  "build_number": 10308,
+  "released_at": "2026-11-30T13:06:41Z",
   "min_webmail_version": "v1.0.0",
-  "changelog": "https://github.com/SagorWeb/smoro/releases/tag/v1.0.0-10307",
+  "changelog": "https://github.com/SagorWeb/smoro/releases/tag/v1.0.0-10308",
   "mandatory": false,
   "clear_cache": false,
   "download": {
     "linux_amd64": {
-      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10307/sendmoro-linux-amd64.tar.gz",
-      "sha256": "790892b2a5660cc1847a366ee32692069c36c25915e4ec9736f8ce10e0db9f95",
-      "signature": "c7b9d063b813f9644493bf946e491589ecdeda9a6a039b70604c18bd553707f74b63593a8b635a13f2e5a887cfe8892fb7dd70070260edb8061f7e30756c8003"
+      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10308/sendmoro-linux-amd64.tar.gz",
+      "sha256": "336978907423ebda536f8b60d4debaf63d31e31d8da9691fbdd4c195536228c2",
+      "signature": "7cf1411fb1c39d5cb65c113ffcb53064c9bf132c0f9e082736f7f9773f38de145fc451b1160457576e103d8d31c31d3ccfd0e1f2a21aed922021883c7c842508"
     },
     "installer_linux_amd64": {
-      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10307/sendmoro-installer-linux-amd64.tar.gz",
-      "sha256": "338a3b705af8a7c614e6ab5d1b5721c2c5d7430ed6c94924d5d8461dd1fbcc61"
+      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10308/sendmoro-installer-linux-amd64.tar.gz",
+      "sha256": "afbd878456d747cf9721fbd78141910870c8247684ee7ea0676c693cc1c43568"
     }
   },
   "sha256": {
-    "sendmoro-linux-amd64.tar.gz": "790892b2a5660cc1847a366ee32692069c36c25915e4ec9736f8ce10e0db9f95",
-    "sendmoro-installer-linux-amd64.tar.gz": "338a3b705af8a7c614e6ab5d1b5721c2c5d7430ed6c94924d5d8461dd1fbcc61"
+    "sendmoro-linux-amd64.tar.gz": "336978907423ebda536f8b60d4debaf63d31e31d8da9691fbdd4c195536228c2",
+    "sendmoro-installer-linux-amd64.tar.gz": "afbd878456d747cf9721fbd78141910870c8247684ee7ea0676c693cc1c43568"
   }
 }
