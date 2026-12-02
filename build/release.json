@@ -1,24 +1,24 @@
 {
   "version": "v1.0.0",
-  "build_number": 10314,
-  "released_at": "2026-12-02T03:08:47Z",
+  "build_number": 10315,
+  "released_at": "2026-12-02T04:38:36Z",
   "min_webmail_version": "v1.0.0",
-  "changelog": "https://github.com/SagorWeb/smoro/releases/tag/v1.0.0-10314",
+  "changelog": "https://github.com/SagorWeb/smoro/releases/tag/v1.0.0-10315",
   "mandatory": false,
   "clear_cache": false,
   "download": {
     "linux_amd64": {
-      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10314/sendmoro-linux-amd64.tar.gz",
-      "sha256": "9f2bdc962aa016d296a0e80be09a9d4a063569c80f60e7fb88f8d372d390b892",
-      "signature": "4c9aac40f745d16d48d4a46978874bda1643419f82afe9d5e2cb6222547b6a7c6180b310e5ad3f024eafbca6756695491d673aba214867d07d383d14f7b9ac0c"
+      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10315/sendmoro-linux-amd64.tar.gz",
+      "sha256": "c925c04a9944b8530f43ea80110c5d4040dda3e0b9acd69cc60241d9d5e2415f",
+      "signature": "9460a486c9400cd7e634f83c90d9df81879a97ce1008322ceb87e1ce722324d98390b7a3cfb54826be7ace1aa2ed1bef084551d9d00d4057c529f6abb633a905"
     },
     "installer_linux_amd64": {
-      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10314/sendmoro-installer-linux-amd64.tar.gz",
-      "sha256": "7c5fc45d9e2c128dc1b5df25c293aa0ab419201c3bec783378576a308079838e"
+      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10315/sendmoro-installer-linux-amd64.tar.gz",
+      "sha256": "22335ca5c3bf0a0a2b9de2837ac53f42983e386f6a963e9ae939870390335c0a"
     }
   },
   "sha256": {
-    "sendmoro-linux-amd64.tar.gz": "9f2bdc962aa016d296a0e80be09a9d4a063569c80f60e7fb88f8d372d390b892",
-    "sendmoro-installer-linux-amd64.tar.gz": "7c5fc45d9e2c128dc1b5df25c293aa0ab419201c3bec783378576a308079838e"
+    "sendmoro-linux-amd64.tar.gz": "c925c04a9944b8530f43ea80110c5d4040dda3e0b9acd69cc60241d9d5e2415f",
+    "sendmoro-installer-linux-amd64.tar.gz": "22335ca5c3bf0a0a2b9de2837ac53f42983e386f6a963e9ae939870390335c0a"
   }
 }
