@@ -1,24 +1,24 @@
 {
   "version": "v1.0.0",
-  "build_number": 10316,
-  "released_at": "2026-12-02T05:08:27Z",
+  "build_number": 10317,
+  "released_at": "2026-12-02T09:32:47Z",
   "min_webmail_version": "v1.0.0",
-  "changelog": "https://github.com/SagorWeb/smoro/releases/tag/v1.0.0-10316",
+  "changelog": "https://github.com/SagorWeb/smoro/releases/tag/v1.0.0-10317",
   "mandatory": false,
   "clear_cache": false,
   "download": {
     "linux_amd64": {
-      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10316/sendmoro-linux-amd64.tar.gz",
-      "sha256": "5b8781d54a7839eb95b00fb2dfb6184f886bf1d805b1bdf80f181f377dd1880d",
-      "signature": "66d0f10522c03f287908711a943003d8a1766c5f7240ea6c46f8afccc3cf6a07467efd95cc1b4c8b5f6fc00dc11355bd6ee559ca887f772d4482ecea4b9d200e"
+      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10317/sendmoro-linux-amd64.tar.gz",
+      "sha256": "b8ba201bf7d11a6ddc2746260d16e4b56c893173e7c32645e34b19c36243e67c",
+      "signature": "f4ae69fa375f7125f566be2f2bc71187238a201ec1139f582752a83bf8bff32ae8cdb3fe1b23a57187c88f52524dc9ce629f0989e8e7458b7018b92d9328bb0a"
     },
     "installer_linux_amd64": {
-      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10316/sendmoro-installer-linux-amd64.tar.gz",
-      "sha256": "0833f6460ce0d09f95ac9eca0f22b775deaa0ea9ee8dc4625cb3c52fff7b324b"
+      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10317/sendmoro-installer-linux-amd64.tar.gz",
+      "sha256": "8ea44f0a1511752ec0359ee41d1ef2bbd78b245ee2d94aae7a4ac5098254a07e"
     }
   },
   "sha256": {
-    "sendmoro-linux-amd64.tar.gz": "5b8781d54a7839eb95b00fb2dfb6184f886bf1d805b1bdf80f181f377dd1880d",
-    "sendmoro-installer-linux-amd64.tar.gz": "0833f6460ce0d09f95ac9eca0f22b775deaa0ea9ee8dc4625cb3c52fff7b324b"
+    "sendmoro-linux-amd64.tar.gz": "b8ba201bf7d11a6ddc2746260d16e4b56c893173e7c32645e34b19c36243e67c",
+    "sendmoro-installer-linux-amd64.tar.gz": "8ea44f0a1511752ec0359ee41d1ef2bbd78b245ee2d94aae7a4ac5098254a07e"
   }
 }
