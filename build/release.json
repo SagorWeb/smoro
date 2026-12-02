@@ -1,24 +1,24 @@
 {
   "version": "v1.0.0",
-  "build_number": 10313,
-  "released_at": "2026-12-02T02:17:42Z",
+  "build_number": 10314,
+  "released_at": "2026-12-02T03:08:47Z",
   "min_webmail_version": "v1.0.0",
-  "changelog": "https://github.com/SagorWeb/smoro/releases/tag/v1.0.0-10313",
+  "changelog": "https://github.com/SagorWeb/smoro/releases/tag/v1.0.0-10314",
   "mandatory": false,
   "clear_cache": false,
   "download": {
     "linux_amd64": {
-      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10313/sendmoro-linux-amd64.tar.gz",
-      "sha256": "f16d63f9b80d47064c18a7a44641524ce8c32f0e296a32fcf5a3cb6cd941c6ae",
-      "signature": "5ca0504275ba8b3d4b5b07cd42b5947d51f9a6bfceb2f9b5581733f8a462367e5ad50d6f7a04b9f3848e75a71e2b7f31de146243f674fd1c44d2b300aa70f305"
+      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10314/sendmoro-linux-amd64.tar.gz",
+      "sha256": "9f2bdc962aa016d296a0e80be09a9d4a063569c80f60e7fb88f8d372d390b892",
+      "signature": "4c9aac40f745d16d48d4a46978874bda1643419f82afe9d5e2cb6222547b6a7c6180b310e5ad3f024eafbca6756695491d673aba214867d07d383d14f7b9ac0c"
     },
     "installer_linux_amd64": {
-      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10313/sendmoro-installer-linux-amd64.tar.gz",
-      "sha256": "eb1cfe24c696a1b031dc14d9a5cce5302a71c93fe1de93fba926c75c55665b59"
+      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10314/sendmoro-installer-linux-amd64.tar.gz",
+      "sha256": "7c5fc45d9e2c128dc1b5df25c293aa0ab419201c3bec783378576a308079838e"
     }
   },
   "sha256": {
-    "sendmoro-linux-amd64.tar.gz": "f16d63f9b80d47064c18a7a44641524ce8c32f0e296a32fcf5a3cb6cd941c6ae",
-    "sendmoro-installer-linux-amd64.tar.gz": "eb1cfe24c696a1b031dc14d9a5cce5302a71c93fe1de93fba926c75c55665b59"
+    "sendmoro-linux-amd64.tar.gz": "9f2bdc962aa016d296a0e80be09a9d4a063569c80f60e7fb88f8d372d390b892",
+    "sendmoro-installer-linux-amd64.tar.gz": "7c5fc45d9e2c128dc1b5df25c293aa0ab419201c3bec783378576a308079838e"
   }
 }
