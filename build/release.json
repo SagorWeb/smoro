@@ -1,24 +1,24 @@
 {
   "version": "v1.0.0",
-  "build_number": 10319,
-  "released_at": "2026-12-02T12:07:06Z",
+  "build_number": 10320,
+  "released_at": "2026-12-02T18:46:49Z",
   "min_webmail_version": "v1.0.0",
-  "changelog": "https://github.com/SagorWeb/smoro/releases/tag/v1.0.0-10319",
+  "changelog": "https://github.com/SagorWeb/smoro/releases/tag/v1.0.0-10320",
   "mandatory": false,
   "clear_cache": false,
   "download": {
     "linux_amd64": {
-      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10319/sendmoro-linux-amd64.tar.gz",
-      "sha256": "b8b127f8fb8e624df359549d921cf995967299bd06324346d18611a91697f163",
-      "signature": "a4763e673a5208fc5cec974a0317338d5c5effb5de7264694f9494862204e4263cafd3c64db3375ee528656983dd4fc45a1b6a2f665d2685d651647fee5f1908"
+      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10320/sendmoro-linux-amd64.tar.gz",
+      "sha256": "bb8d0dc5f0f20e1ff6b0e27552bdebc16bdcbc7593df2d7458c1032cf8d1cbbd",
+      "signature": "ea01f51e4c5aa4719bf1717febe67900763f47c4978ed94e790ff3bf41251152e9680926513bef7a4eee4ccbf72d7190f5079f37b0d2c650ff095284fcb2160e"
     },
     "installer_linux_amd64": {
-      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10319/sendmoro-installer-linux-amd64.tar.gz",
-      "sha256": "4577267046ea78cea8c8cd92f936b79f15a43a4bd45e7f34e5fd6e1d0402938c"
+      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10320/sendmoro-installer-linux-amd64.tar.gz",
+      "sha256": "4533b252b43950baf2914ae062d77a1bd1119eac31c3960dfe915ccd82d74d75"
     }
   },
   "sha256": {
-    "sendmoro-linux-amd64.tar.gz": "b8b127f8fb8e624df359549d921cf995967299bd06324346d18611a91697f163",
-    "sendmoro-installer-linux-amd64.tar.gz": "4577267046ea78cea8c8cd92f936b79f15a43a4bd45e7f34e5fd6e1d0402938c"
+    "sendmoro-linux-amd64.tar.gz": "bb8d0dc5f0f20e1ff6b0e27552bdebc16bdcbc7593df2d7458c1032cf8d1cbbd",
+    "sendmoro-installer-linux-amd64.tar.gz": "4533b252b43950baf2914ae062d77a1bd1119eac31c3960dfe915ccd82d74d75"
   }
 }
