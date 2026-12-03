@@ -1,24 +1,24 @@
 {
   "version": "v1.0.0",
-  "build_number": 10324,
-  "released_at": "2026-12-03T11:38:29Z",
+  "build_number": 10325,
+  "released_at": "2026-12-03T12:29:40Z",
   "min_webmail_version": "v1.0.0",
-  "changelog": "https://github.com/SagorWeb/smoro/releases/tag/v1.0.0-10324",
+  "changelog": "https://github.com/SagorWeb/smoro/releases/tag/v1.0.0-10325",
   "mandatory": false,
   "clear_cache": false,
   "download": {
     "linux_amd64": {
-      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10324/sendmoro-linux-amd64.tar.gz",
-      "sha256": "c0c5bb3a7b9eeb722d091a7b2aa74928e02ddf5159d9190d4b51ecbd4fcca6eb",
-      "signature": "23645953d7afc9c567bcf9d0d438ec6ef5977217b5093ad7e598599746070d8ee95eacd4f2f18785d386190e59f1b50aaeec143adda192b9f1449769e8eec20b"
+      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10325/sendmoro-linux-amd64.tar.gz",
+      "sha256": "9f367e381c8a6cda2a4f6b95ca12b24474adf636d13c070883fd7e03c38b4b0a",
+      "signature": "959280a468d247d1c38ca5065fdbaf4f6a462d7664a1118edf756aad562687c81bc0756a152f41678a1728601f125756b80493f1ceb6f091571946adeae85705"
     },
     "installer_linux_amd64": {
-      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10324/sendmoro-installer-linux-amd64.tar.gz",
-      "sha256": "859a3d39b7b0bc1aaab0a606e01c94e3aace5a74bc04dcdd4ac38ad47e23a358"
+      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10325/sendmoro-installer-linux-amd64.tar.gz",
+      "sha256": "066b8e255d3d5f7ec80ab2b00a064d0a0d81efd79ed6b70caf1744af73e4236e"
     }
   },
   "sha256": {
-    "sendmoro-linux-amd64.tar.gz": "c0c5bb3a7b9eeb722d091a7b2aa74928e02ddf5159d9190d4b51ecbd4fcca6eb",
-    "sendmoro-installer-linux-amd64.tar.gz": "859a3d39b7b0bc1aaab0a606e01c94e3aace5a74bc04dcdd4ac38ad47e23a358"
+    "sendmoro-linux-amd64.tar.gz": "9f367e381c8a6cda2a4f6b95ca12b24474adf636d13c070883fd7e03c38b4b0a",
+    "sendmoro-installer-linux-amd64.tar.gz": "066b8e255d3d5f7ec80ab2b00a064d0a0d81efd79ed6b70caf1744af73e4236e"
   }
 }
