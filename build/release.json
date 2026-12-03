@@ -1,24 +1,24 @@
 {
   "version": "v1.0.0",
-  "build_number": 10325,
-  "released_at": "2026-12-03T12:29:40Z",
+  "build_number": 10326,
+  "released_at": "2026-12-03T15:35:35Z",
   "min_webmail_version": "v1.0.0",
-  "changelog": "https://github.com/SagorWeb/smoro/releases/tag/v1.0.0-10325",
+  "changelog": "https://github.com/SagorWeb/smoro/releases/tag/v1.0.0-10326",
   "mandatory": false,
   "clear_cache": false,
   "download": {
     "linux_amd64": {
-      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10325/sendmoro-linux-amd64.tar.gz",
-      "sha256": "9f367e381c8a6cda2a4f6b95ca12b24474adf636d13c070883fd7e03c38b4b0a",
-      "signature": "959280a468d247d1c38ca5065fdbaf4f6a462d7664a1118edf756aad562687c81bc0756a152f41678a1728601f125756b80493f1ceb6f091571946adeae85705"
+      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10326/sendmoro-linux-amd64.tar.gz",
+      "sha256": "08d21adeacb8d9107854e7915e838a5f0a456537fddca8a9f64297181038ecf4",
+      "signature": "300a81f7ccd03ab734821cff95b3881a6711fb2c20b042028666227f4a3826c03c3e06e8c4c866f7e4fb59225f0197a9a2a88f910754f6851f2543109f252d06"
     },
     "installer_linux_amd64": {
-      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10325/sendmoro-installer-linux-amd64.tar.gz",
-      "sha256": "066b8e255d3d5f7ec80ab2b00a064d0a0d81efd79ed6b70caf1744af73e4236e"
+      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10326/sendmoro-installer-linux-amd64.tar.gz",
+      "sha256": "5cfc6f45c30a8a3ef8fc431cb419e34445a350c6dc4a102e5cf05d7524281c09"
     }
   },
   "sha256": {
-    "sendmoro-linux-amd64.tar.gz": "9f367e381c8a6cda2a4f6b95ca12b24474adf636d13c070883fd7e03c38b4b0a",
-    "sendmoro-installer-linux-amd64.tar.gz": "066b8e255d3d5f7ec80ab2b00a064d0a0d81efd79ed6b70caf1744af73e4236e"
+    "sendmoro-linux-amd64.tar.gz": "08d21adeacb8d9107854e7915e838a5f0a456537fddca8a9f64297181038ecf4",
+    "sendmoro-installer-linux-amd64.tar.gz": "5cfc6f45c30a8a3ef8fc431cb419e34445a350c6dc4a102e5cf05d7524281c09"
   }
 }
