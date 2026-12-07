@@ -1,24 +1,24 @@
 {
   "version": "v1.0.0",
-  "build_number": 10328,
-  "released_at": "2026-12-05T07:16:31Z",
+  "build_number": 10329,
+  "released_at": "2026-12-07T10:52:00Z",
   "min_webmail_version": "v1.0.0",
-  "changelog": "https://github.com/SagorWeb/smoro/releases/tag/v1.0.0-10328",
+  "changelog": "https://github.com/SagorWeb/smoro/releases/tag/v1.0.0-10329",
   "mandatory": false,
   "clear_cache": false,
   "download": {
     "linux_amd64": {
-      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10328/sendmoro-linux-amd64.tar.gz",
-      "sha256": "90a068f9d3ba92a504345de478859762b7d16c045c3c72ac77edc28f1b3d485b",
-      "signature": "ace3f0c4788cf4707853f1bd68c5c1129aace0c23e0c323bcaf5414d0b5c4e283eba2636a105c8508de30a6889d9c433746a7528abd16020b015343b35098c06"
+      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10329/sendmoro-linux-amd64.tar.gz",
+      "sha256": "5ea39d2c000184aadf2d85b2f2b4d7a41cab274f10211970e0e935a0f0347ee4",
+      "signature": "c1ed805f02d745c87bb03aa5c5fe5ed85435014c68e01d67cd087363fb500a5a8a4012c5b825e6295b13822a983a23976b2ec2b848dcc4c7dd902f922ab57002"
     },
     "installer_linux_amd64": {
-      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10328/sendmoro-installer-linux-amd64.tar.gz",
-      "sha256": "432e519150cdc519d7e7a60b3e95978aa7a030648bd4290e5a9302d013c35539"
+      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10329/sendmoro-installer-linux-amd64.tar.gz",
+      "sha256": "b890aace3385eb4c7db2f13f12164280c6943e0a351716a9962a526c97fa636b"
     }
   },
   "sha256": {
-    "sendmoro-linux-amd64.tar.gz": "90a068f9d3ba92a504345de478859762b7d16c045c3c72ac77edc28f1b3d485b",
-    "sendmoro-installer-linux-amd64.tar.gz": "432e519150cdc519d7e7a60b3e95978aa7a030648bd4290e5a9302d013c35539"
+    "sendmoro-linux-amd64.tar.gz": "5ea39d2c000184aadf2d85b2f2b4d7a41cab274f10211970e0e935a0f0347ee4",
+    "sendmoro-installer-linux-amd64.tar.gz": "b890aace3385eb4c7db2f13f12164280c6943e0a351716a9962a526c97fa636b"
   }
 }
