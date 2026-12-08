@@ -1,24 +1,24 @@
 {
   "version": "v1.0.0",
-  "build_number": 10330,
-  "released_at": "2026-12-08T05:40:36Z",
+  "build_number": 10331,
+  "released_at": "2026-12-08T11:22:47Z",
   "min_webmail_version": "v1.0.0",
-  "changelog": "https://github.com/SagorWeb/smoro/releases/tag/v1.0.0-10330",
+  "changelog": "https://github.com/SagorWeb/smoro/releases/tag/v1.0.0-10331",
   "mandatory": false,
   "clear_cache": false,
   "download": {
     "linux_amd64": {
-      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10330/sendmoro-linux-amd64.tar.gz",
-      "sha256": "c0de5a1ed73a2c7db1aa478c27b1795fb2cf186a26742247463dad6923229f59",
-      "signature": "98fce5a90635de984e8f947a49e3404fe51ceb11fe79d10b6004c7ff5763b1654b1ed06316bfe3401d3bed107c4b41df7e697d084c6ae5d6e001671bb44cc901"
+      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10331/sendmoro-linux-amd64.tar.gz",
+      "sha256": "0455c79a218cb021fa48b4f5a7ab490e35d8359021925b2f7432df916e2c2346",
+      "signature": "c0070d3fe6df3c0f29ba2a8850efe934e8c2b94d8048c5548f88edbaf4c630953d124c938ac444bf1adbe58ac250f4bfe959d92dfaa95930f02c616bfb077304"
     },
     "installer_linux_amd64": {
-      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10330/sendmoro-installer-linux-amd64.tar.gz",
-      "sha256": "9af857f1a9ed194f3e8db3321b061817cb01d0f9274952ea2e1012540d0a1f5e"
+      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10331/sendmoro-installer-linux-amd64.tar.gz",
+      "sha256": "fc9edaa8022f41319a24629f6cc1302aea307df8c62b9bbe8345a9fad9c92905"
     }
   },
   "sha256": {
-    "sendmoro-linux-amd64.tar.gz": "c0de5a1ed73a2c7db1aa478c27b1795fb2cf186a26742247463dad6923229f59",
-    "sendmoro-installer-linux-amd64.tar.gz": "9af857f1a9ed194f3e8db3321b061817cb01d0f9274952ea2e1012540d0a1f5e"
+    "sendmoro-linux-amd64.tar.gz": "0455c79a218cb021fa48b4f5a7ab490e35d8359021925b2f7432df916e2c2346",
+    "sendmoro-installer-linux-amd64.tar.gz": "fc9edaa8022f41319a24629f6cc1302aea307df8c62b9bbe8345a9fad9c92905"
   }
 }
