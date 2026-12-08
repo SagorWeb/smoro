@@ -1,24 +1,24 @@
 {
   "version": "v1.0.0",
-  "build_number": 10329,
-  "released_at": "2026-12-07T10:52:00Z",
+  "build_number": 10330,
+  "released_at": "2026-12-08T05:40:36Z",
   "min_webmail_version": "v1.0.0",
-  "changelog": "https://github.com/SagorWeb/smoro/releases/tag/v1.0.0-10329",
+  "changelog": "https://github.com/SagorWeb/smoro/releases/tag/v1.0.0-10330",
   "mandatory": false,
   "clear_cache": false,
   "download": {
     "linux_amd64": {
-      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10329/sendmoro-linux-amd64.tar.gz",
-      "sha256": "5ea39d2c000184aadf2d85b2f2b4d7a41cab274f10211970e0e935a0f0347ee4",
-      "signature": "c1ed805f02d745c87bb03aa5c5fe5ed85435014c68e01d67cd087363fb500a5a8a4012c5b825e6295b13822a983a23976b2ec2b848dcc4c7dd902f922ab57002"
+      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10330/sendmoro-linux-amd64.tar.gz",
+      "sha256": "c0de5a1ed73a2c7db1aa478c27b1795fb2cf186a26742247463dad6923229f59",
+      "signature": "98fce5a90635de984e8f947a49e3404fe51ceb11fe79d10b6004c7ff5763b1654b1ed06316bfe3401d3bed107c4b41df7e697d084c6ae5d6e001671bb44cc901"
     },
     "installer_linux_amd64": {
-      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10329/sendmoro-installer-linux-amd64.tar.gz",
-      "sha256": "b890aace3385eb4c7db2f13f12164280c6943e0a351716a9962a526c97fa636b"
+      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10330/sendmoro-installer-linux-amd64.tar.gz",
+      "sha256": "9af857f1a9ed194f3e8db3321b061817cb01d0f9274952ea2e1012540d0a1f5e"
     }
   },
   "sha256": {
-    "sendmoro-linux-amd64.tar.gz": "5ea39d2c000184aadf2d85b2f2b4d7a41cab274f10211970e0e935a0f0347ee4",
-    "sendmoro-installer-linux-amd64.tar.gz": "b890aace3385eb4c7db2f13f12164280c6943e0a351716a9962a526c97fa636b"
+    "sendmoro-linux-amd64.tar.gz": "c0de5a1ed73a2c7db1aa478c27b1795fb2cf186a26742247463dad6923229f59",
+    "sendmoro-installer-linux-amd64.tar.gz": "9af857f1a9ed194f3e8db3321b061817cb01d0f9274952ea2e1012540d0a1f5e"
   }
 }
