@@ -1,24 +1,24 @@
 {
   "version": "v1.0.0",
-  "build_number": 10331,
-  "released_at": "2026-12-08T11:22:47Z",
+  "build_number": 10332,
+  "released_at": "2026-12-09T07:56:15Z",
   "min_webmail_version": "v1.0.0",
-  "changelog": "https://github.com/SagorWeb/smoro/releases/tag/v1.0.0-10331",
+  "changelog": "https://github.com/SagorWeb/smoro/releases/tag/v1.0.0-10332",
   "mandatory": false,
   "clear_cache": false,
   "download": {
     "linux_amd64": {
-      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10331/sendmoro-linux-amd64.tar.gz",
-      "sha256": "0455c79a218cb021fa48b4f5a7ab490e35d8359021925b2f7432df916e2c2346",
-      "signature": "c0070d3fe6df3c0f29ba2a8850efe934e8c2b94d8048c5548f88edbaf4c630953d124c938ac444bf1adbe58ac250f4bfe959d92dfaa95930f02c616bfb077304"
+      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10332/sendmoro-linux-amd64.tar.gz",
+      "sha256": "ff512e618d18e61acb9e1a04c0166de38f47397cce56c2092dcc9758d93d4988",
+      "signature": "3b2ae8b1c835ec37c3b826f59a12493466cceb08223f9c3dd90cc377a986569495ac24be1de8bbaa3abc66caa02edfdfbb55879d63171595dd9658b2991c5d05"
     },
     "installer_linux_amd64": {
-      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10331/sendmoro-installer-linux-amd64.tar.gz",
-      "sha256": "fc9edaa8022f41319a24629f6cc1302aea307df8c62b9bbe8345a9fad9c92905"
+      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10332/sendmoro-installer-linux-amd64.tar.gz",
+      "sha256": "d40d7c5749a7212d9c4330c124ffa297a5fe612e6a8c6496b389845d2574af6b"
     }
   },
   "sha256": {
-    "sendmoro-linux-amd64.tar.gz": "0455c79a218cb021fa48b4f5a7ab490e35d8359021925b2f7432df916e2c2346",
-    "sendmoro-installer-linux-amd64.tar.gz": "fc9edaa8022f41319a24629f6cc1302aea307df8c62b9bbe8345a9fad9c92905"
+    "sendmoro-linux-amd64.tar.gz": "ff512e618d18e61acb9e1a04c0166de38f47397cce56c2092dcc9758d93d4988",
+    "sendmoro-installer-linux-amd64.tar.gz": "d40d7c5749a7212d9c4330c124ffa297a5fe612e6a8c6496b389845d2574af6b"
   }
 }
