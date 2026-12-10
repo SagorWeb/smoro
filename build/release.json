@@ -1,24 +1,24 @@
 {
   "version": "v1.0.0",
-  "build_number": 10335,
-  "released_at": "2026-12-10T13:03:35Z",
+  "build_number": 10336,
+  "released_at": "2026-12-10T14:31:58Z",
   "min_webmail_version": "v1.0.0",
-  "changelog": "https://github.com/SagorWeb/smoro/releases/tag/v1.0.0-10335",
+  "changelog": "https://github.com/SagorWeb/smoro/releases/tag/v1.0.0-10336",
   "mandatory": false,
   "clear_cache": false,
   "download": {
     "linux_amd64": {
-      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10335/sendmoro-linux-amd64.tar.gz",
-      "sha256": "3f324079e49d6bf870ff255d27ccb14f7ef73d967779f67967cbd80e35e79b28",
-      "signature": "5e5ee1dfd6887e8976caa822a2c192760a9a7e1556e6e6e686d1f16106d1d68979df5d777bc649477ed2f9cf12f1b439664c6aca425d9acb16a791de0bc3a700"
+      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10336/sendmoro-linux-amd64.tar.gz",
+      "sha256": "486225fa0bcb6e2315f5c426c0e65f50c19a0fb4d2f361b5e06cc8fbba3bcc44",
+      "signature": "045991ca33d34630427265e0b3b8369f95b873109d403f24ef0c1091634bf40ea88cb0d93b8a9eba29c1fd04e1198faa451ea61032ed69272083ab224198df04"
     },
     "installer_linux_amd64": {
-      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10335/sendmoro-installer-linux-amd64.tar.gz",
-      "sha256": "abc6cfc0061ba6604fc0656412068af318c787fb8e9d4204d2b9a126dbd40588"
+      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10336/sendmoro-installer-linux-amd64.tar.gz",
+      "sha256": "b9a8e69b79e97d911abec8b41455132aa7512890df41e851c727ec4f088ca982"
     }
   },
   "sha256": {
-    "sendmoro-linux-amd64.tar.gz": "3f324079e49d6bf870ff255d27ccb14f7ef73d967779f67967cbd80e35e79b28",
-    "sendmoro-installer-linux-amd64.tar.gz": "abc6cfc0061ba6604fc0656412068af318c787fb8e9d4204d2b9a126dbd40588"
+    "sendmoro-linux-amd64.tar.gz": "486225fa0bcb6e2315f5c426c0e65f50c19a0fb4d2f361b5e06cc8fbba3bcc44",
+    "sendmoro-installer-linux-amd64.tar.gz": "b9a8e69b79e97d911abec8b41455132aa7512890df41e851c727ec4f088ca982"
   }
 }
