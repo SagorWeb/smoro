@@ -2,5 +2,6 @@
 /build/sendmoro-linux-amd64
 /build/sendmoro-installer-linux-amd64
 /build/*.tar.gz
+/build/office-manifest.json
 .DS_Store
 *.DS_Store

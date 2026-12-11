@@ -1,24 +1,24 @@
 {
   "version": "v1.0.0",
-  "build_number": 10339,
-  "released_at": "2026-12-11T12:14:27Z",
+  "build_number": 10340,
+  "released_at": "2026-12-11T12:58:19Z",
   "min_webmail_version": "v1.0.0",
-  "changelog": "https://github.com/SagorWeb/smoro/releases/tag/v1.0.0-10339",
+  "changelog": "https://github.com/SagorWeb/smoro/releases/tag/v1.0.0-10340",
   "mandatory": false,
   "clear_cache": false,
   "download": {
     "linux_amd64": {
-      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10339/sendmoro-linux-amd64.tar.gz",
-      "sha256": "307e7dcfac522343a2c00791b887a2e4d971301de319ca0737cf10349ccacb35",
-      "signature": "5f725dd4295bcf88386e433c0cb4f9df8ce4de04ec53072ddf4c4cefa17fc5a33b5866b312abc5c49a29bf7576ff5383e27e0b41cdfb7056bf952b9830bbc008"
+      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10340/sendmoro-linux-amd64.tar.gz",
+      "sha256": "e986583ac1867d92625c17df1aef8cbbe69ac595988f23c59daf452d0f500834",
+      "signature": "9069324cc4fc82ca0e404d77e7282285230493efa320ec512f036c9d1e14cabcbe298e6a6478f6ef50dbbaa691002817e2833d8ebc26e32aa8b5fdb88cdc9100"
     },
     "installer_linux_amd64": {
-      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10339/sendmoro-installer-linux-amd64.tar.gz",
-      "sha256": "f5544d8737718c2fc67229a86c279767516f7215c5f4c260aabcb7c117395f2e"
+      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10340/sendmoro-installer-linux-amd64.tar.gz",
+      "sha256": "cd3d680a3311fdc227cefe0c321995bfe7a6e731be229c60e477127dd3cc0597"
     }
   },
   "sha256": {
-    "sendmoro-linux-amd64.tar.gz": "307e7dcfac522343a2c00791b887a2e4d971301de319ca0737cf10349ccacb35",
-    "sendmoro-installer-linux-amd64.tar.gz": "f5544d8737718c2fc67229a86c279767516f7215c5f4c260aabcb7c117395f2e"
+    "sendmoro-linux-amd64.tar.gz": "e986583ac1867d92625c17df1aef8cbbe69ac595988f23c59daf452d0f500834",
+    "sendmoro-installer-linux-amd64.tar.gz": "cd3d680a3311fdc227cefe0c321995bfe7a6e731be229c60e477127dd3cc0597"
   }
 }
