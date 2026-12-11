@@ -1,24 +1,24 @@
 {
   "version": "v1.0.0",
-  "build_number": 10341,
-  "released_at": "2026-12-11T13:43:43Z",
+  "build_number": 10342,
+  "released_at": "2026-12-11T14:23:12Z",
   "min_webmail_version": "v1.0.0",
-  "changelog": "https://github.com/SagorWeb/smoro/releases/tag/v1.0.0-10341",
+  "changelog": "https://github.com/SagorWeb/smoro/releases/tag/v1.0.0-10342",
   "mandatory": false,
   "clear_cache": false,
   "download": {
     "linux_amd64": {
-      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10341/sendmoro-linux-amd64.tar.gz",
-      "sha256": "49e37bb06a4fc12ab150973e6211372c594b9fd8afd274d29a4743aa9f0e248d",
-      "signature": "a63389fa9073ea2e90fa5021846c5194be5e6684a54900e35953c54140d000a4419961a612d4cffbd28e3804338080053e6663073ea4c1cdd9316424a570fc06"
+      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10342/sendmoro-linux-amd64.tar.gz",
+      "sha256": "7995cfaa28c1fe336096c9d959ae9f4c591acf1266aeb2e6d4ee446ae9f86698",
+      "signature": "508acade5bfcfa3849c00c3186296ba9ffcdec21723c6d3eb13204ae2f97f5a0d4e88b3d634eaa3b3e668ea547fbba312bfa017324d3f80f3669f06d7fd00202"
     },
     "installer_linux_amd64": {
-      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10341/sendmoro-installer-linux-amd64.tar.gz",
-      "sha256": "8c635fc859d5e5cda0398d40f3c0111bab45f5077746964a400eff41416e8861"
+      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10342/sendmoro-installer-linux-amd64.tar.gz",
+      "sha256": "b727a8bcd9548388d96f2bf71c221651e71418ecb467a9ec7fac14e3cdb5aae7"
     }
   },
   "sha256": {
-    "sendmoro-linux-amd64.tar.gz": "49e37bb06a4fc12ab150973e6211372c594b9fd8afd274d29a4743aa9f0e248d",
-    "sendmoro-installer-linux-amd64.tar.gz": "8c635fc859d5e5cda0398d40f3c0111bab45f5077746964a400eff41416e8861"
+    "sendmoro-linux-amd64.tar.gz": "7995cfaa28c1fe336096c9d959ae9f4c591acf1266aeb2e6d4ee446ae9f86698",
+    "sendmoro-installer-linux-amd64.tar.gz": "b727a8bcd9548388d96f2bf71c221651e71418ecb467a9ec7fac14e3cdb5aae7"
   }
 }
