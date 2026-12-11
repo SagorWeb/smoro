@@ -1,24 +1,24 @@
 {
   "version": "v1.0.0",
-  "build_number": 10343,
-  "released_at": "2026-12-11T15:53:46Z",
+  "build_number": 10344,
+  "released_at": "2026-12-11T17:14:30Z",
   "min_webmail_version": "v1.0.0",
-  "changelog": "https://github.com/SagorWeb/smoro/releases/tag/v1.0.0-10343",
+  "changelog": "https://github.com/SagorWeb/smoro/releases/tag/v1.0.0-10344",
   "mandatory": false,
   "clear_cache": false,
   "download": {
     "linux_amd64": {
-      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10343/sendmoro-linux-amd64.tar.gz",
-      "sha256": "78efa6400de0e7376f5056ea9d20af1e229d25fd299ec18c2b7f3c66d8eca71e",
-      "signature": "cafc389d3b92db8d3e825273cadd5f0b8afaa82cf7e6652cbf2e76e741cd17fec13fdcb4362263c10aef706362ed73cf0520c93ac62221e2dbc6c6a52848b90a"
+      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10344/sendmoro-linux-amd64.tar.gz",
+      "sha256": "14ae839e8d6b0757dcd81dd473de00fdec36e8d48191a13d8fb4235354070a19",
+      "signature": "bfcdfa015aa294217377f13085a2b8e6a2029c6ad929b116fc6013c3b63060c1f72dc6221432dbe94a830a0807215777b55a6d67588bae5fc13878aa0187bf08"
     },
     "installer_linux_amd64": {
-      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10343/sendmoro-installer-linux-amd64.tar.gz",
-      "sha256": "38df858af9794c1aa70baebdc21de60149b82ba2fc22d873043f07fd8308de6d"
+      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10344/sendmoro-installer-linux-amd64.tar.gz",
+      "sha256": "b2516c7f5dd0b79731c6f8f0dd5f6e84dd6e2d8cdfe7500f6cd48785ed6fb701"
     }
   },
   "sha256": {
-    "sendmoro-linux-amd64.tar.gz": "78efa6400de0e7376f5056ea9d20af1e229d25fd299ec18c2b7f3c66d8eca71e",
-    "sendmoro-installer-linux-amd64.tar.gz": "38df858af9794c1aa70baebdc21de60149b82ba2fc22d873043f07fd8308de6d"
+    "sendmoro-linux-amd64.tar.gz": "14ae839e8d6b0757dcd81dd473de00fdec36e8d48191a13d8fb4235354070a19",
+    "sendmoro-installer-linux-amd64.tar.gz": "b2516c7f5dd0b79731c6f8f0dd5f6e84dd6e2d8cdfe7500f6cd48785ed6fb701"
   }
 }
