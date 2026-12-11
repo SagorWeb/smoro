@@ -3,19 +3,21 @@ SENDMORO — THIRD-PARTY OPEN-SOURCE SOFTWARE NOTICES & LICENSES
 ===============================================================================
 
 Sendmoro incorporates and distributes third-party open-source software,
-WebAssembly office engines, and web fonts under their respective licenses.
-Each component remains subject to its own copyright and license terms.
+WebAssembly office engines, offline IP datasets, and web fonts under their
+respective licenses. Each component remains subject to its own copyright and
+license terms.
 
 -------------------------------------------------------------------------------
 1. WEBASSEMBLY OFFICE ENGINES (BUNDLED IN dist/office/)
 -------------------------------------------------------------------------------
-  - Sendmoro Docs (based on WordCraft by the ArtCraft Team and contributors)
+  - Sendmoro Docs (WordCraft v0.21.0 by the ArtCraft Team / storytold)
     License: Dual-licensed under MIT OR Apache-2.0
     Notices: dist/office/docs/LICENSE-MIT, LICENSE-APACHE, NOTICE, ATTRIBUTION.md
-    Embedded Fonts: Inter, JetBrains Mono, Source Sans 3, Source Serif 4
-      (SIL Open Font License 1.1; see dist/office/docs/OFL-*.txt)
+    Embedded Fonts: Noto Sans (Arabic, CJK SC, Devanagari, Georgian, Hebrew,
+      Symbols, Symbols 2, Thai), BIZ UDMincho/UDPGothic, LXGW WenKai Lite,
+      Nanum Gothic, Shippori Mincho (SIL Open Font License 1.1; see dist/office/docs/OFL-*.txt)
 
-  - Sendmoro Sheets (based on GridCraft by the ArtCraft Team and contributors)
+  - Sendmoro Sheets (GridCraft v0.20.0 by the ArtCraft Team / storytold)
     License: Dual-licensed under MIT OR Apache-2.0
     Notices: dist/office/sheets/LICENSE-MIT, LICENSE-APACHE, NOTICE, ATTRIBUTION.md
 
@@ -36,16 +38,19 @@ Each component remains subject to its own copyright and license terms.
     License: Apache License 2.0 (dist/fonts/roboto/LICENSE.txt)
 
 -------------------------------------------------------------------------------
-3. ANTI-SPAM & THREAT RULESETS
+3. ANTI-SPAM RULESETS & EMBEDDED DATASETS
 -------------------------------------------------------------------------------
   - Spamhaus DQS Rspamd Ruleset (optional, operator-configured)
     License: Apache License 2.0 (https://github.com/spamhaus/rspamd-dqs)
+  - Offline GeoIP Country Ranges (embedded in backend/internal/device/geoip_db.bin.gz)
+    Source: @ip-location-db/geo-whois-asn-country & @ip-location-db/asn-country
+    License: CC0 1.0 Universal (Public Domain)
 
 -------------------------------------------------------------------------------
-4. ORCHESTRATED SYSTEM PACKAGES (INSTALLED VIA OS PACKAGE MANAGER)
+4. ORCHESTRATED SYSTEM PACKAGES (INSTALLED VIA OS PACKAGE MANAGER / ADD-ONS)
 -------------------------------------------------------------------------------
-  Sendmoro's server installer provisions standard OS packages without linking
-  to them:
+  Sendmoro's server installer and host helper provision standard OS packages
+  and optional external daemons without linking to them:
   - Postfix (IBM Public License 1.0 / Eclipse Public License 2.0)
   - Dovecot 2.4 & Pigeonhole Sieve (MIT / LGPL-2.1)
   - Rspamd (Apache License 2.0)
@@ -53,13 +58,19 @@ Each component remains subject to its own copyright and license terms.
   - Valkey (BSD-3-Clause)
   - Nginx (BSD-2-Clause)
   - Unbound (BSD-3-Clause)
+  - Fail2ban (GNU GPLv2+)
+  - Certbot (Apache License 2.0)
+  - Poppler / poppler-utils (GNU GPLv2+ — external pdftotext FTS helper)
+  - PostSRSd (optional; GNU GPLv2+)
+  - postfix-mta-sts-resolver (optional; MIT)
+  - Olefy (optional; Apache License 2.0)
   - ClamAV (optional external daemon; GNU GPLv2 — not linked)
+  - Ollama (optional external local AI daemon; MIT — not linked)
 
 -------------------------------------------------------------------------------
-5. GO BACKEND DEPENDENCIES (backend/go.mod)
+5. GO BACKEND RUNTIME DEPENDENCIES (COMPILED INTO sendmoro-linux-amd64)
 -------------------------------------------------------------------------------
   - github.com/SherClockHolmes/webpush-go v1.4.0
-  - github.com/alicebob/miniredis/v2 v2.40.0
   - github.com/arran4/golang-ical v0.3.8
   - github.com/aws/aws-sdk-go-v2 v1.48.0
   - github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream v1.7.27
@@ -100,6 +111,7 @@ Each component remains subject to its own copyright and license terms.
   - github.com/jackc/pgservicefile v0.0.0-20240606120523-5a60cdf6a761
   - github.com/jackc/pgx/v5 v5.13.0
   - github.com/jackc/puddle/v2 v2.2.3
+  - github.com/klauspost/compress v1.20.2
   - github.com/mattn/go-colorable v0.1.15
   - github.com/mattn/go-isatty v0.0.24
   - github.com/munnerz/goautoneg v0.0.0-20191010083416-a7dc8b61c822
@@ -113,10 +125,9 @@ Each component remains subject to its own copyright and license terms.
   - github.com/rs/zerolog v1.35.1
   - github.com/tinylib/msgp v1.6.4
   - github.com/x448/float16 v0.8.4
-  - github.com/yuin/gopher-lua v1.1.1
   - go.uber.org/atomic v1.12.0
-  - golang.org/x/crypto v0.59.0
-  - golang.org/x/net v0.63.0
+  - golang.org/x/crypto v0.60.0
+  - golang.org/x/net v0.64.0
   - golang.org/x/sync v0.25.0
   - golang.org/x/sys v0.50.0
   - golang.org/x/term v0.48.0
@@ -124,25 +135,24 @@ Each component remains subject to its own copyright and license terms.
   - google.golang.org/protobuf v1.36.12
 
 -------------------------------------------------------------------------------
-6. GO INSTALLER DEPENDENCIES (sendmoro-installer/go.mod)
+6. GO INSTALLER RUNTIME DEPENDENCIES (COMPILED INTO sendmoro-installer)
 -------------------------------------------------------------------------------
-  - golang.org/x/crypto v0.59.0
-  - golang.org/x/net v0.63.0
+  - golang.org/x/crypto v0.60.0
+  - golang.org/x/net v0.64.0
   - golang.org/x/sys v0.50.0
 
 -------------------------------------------------------------------------------
-7. FRONTEND RUNTIME DEPENDENCIES (package.json)
+7. FRONTEND RUNTIME DEPENDENCIES (BUNDLED IN dist/)
 -------------------------------------------------------------------------------
-  - @simplewebauthn/browser (^14.0.0)
-  - @tailwindcss/vite (^4.3.3)
-  - dompurify (^3.4.15)
-  - i18next (^26.4.2)
-  - i18next-browser-languagedetector (^8.2.1)
-  - lucide-react (^1.45.0)
-  - openpgp (^6.3.3)
-  - qrcode.react (^4.2.0)
-  - react (^19.3.0)
-  - react-dom (^19.3.0)
-  - react-i18next (^17.0.14)
-  - react-router-dom (^7.18.3)
-  - tailwindcss (^4.3.3)
+  - @simplewebauthn/browser v14.0.0 (MIT)
+  - dompurify v3.5.0 (MPL-2.0 OR Apache-2.0)
+  - i18next v26.7.2 (MIT)
+  - i18next-browser-languagedetector v8.3.1 (MIT)
+  - lucide-react v1.78.0 (ISC)
+  - openpgp v6.3.3 (LGPL-3.0+)
+  - qrcode.react v4.2.0 (ISC)
+  - react v19.3.1 (MIT)
+  - react-dom v19.3.1 (MIT)
+  - react-i18next v17.1.13 (MIT)
+  - react-router-dom v7.18.6 (MIT)
+  - workbox (service worker runtime via vite-plugin-pwa) v7.4.1 (MIT)
