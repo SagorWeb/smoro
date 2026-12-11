@@ -1,24 +1,24 @@
 {
   "version": "v1.0.0",
-  "build_number": 10340,
-  "released_at": "2026-12-11T12:58:19Z",
+  "build_number": 10341,
+  "released_at": "2026-12-11T13:43:43Z",
   "min_webmail_version": "v1.0.0",
-  "changelog": "https://github.com/SagorWeb/smoro/releases/tag/v1.0.0-10340",
+  "changelog": "https://github.com/SagorWeb/smoro/releases/tag/v1.0.0-10341",
   "mandatory": false,
   "clear_cache": false,
   "download": {
     "linux_amd64": {
-      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10340/sendmoro-linux-amd64.tar.gz",
-      "sha256": "e986583ac1867d92625c17df1aef8cbbe69ac595988f23c59daf452d0f500834",
-      "signature": "9069324cc4fc82ca0e404d77e7282285230493efa320ec512f036c9d1e14cabcbe298e6a6478f6ef50dbbaa691002817e2833d8ebc26e32aa8b5fdb88cdc9100"
+      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10341/sendmoro-linux-amd64.tar.gz",
+      "sha256": "49e37bb06a4fc12ab150973e6211372c594b9fd8afd274d29a4743aa9f0e248d",
+      "signature": "a63389fa9073ea2e90fa5021846c5194be5e6684a54900e35953c54140d000a4419961a612d4cffbd28e3804338080053e6663073ea4c1cdd9316424a570fc06"
     },
     "installer_linux_amd64": {
-      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10340/sendmoro-installer-linux-amd64.tar.gz",
-      "sha256": "cd3d680a3311fdc227cefe0c321995bfe7a6e731be229c60e477127dd3cc0597"
+      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10341/sendmoro-installer-linux-amd64.tar.gz",
+      "sha256": "8c635fc859d5e5cda0398d40f3c0111bab45f5077746964a400eff41416e8861"
     }
   },
   "sha256": {
-    "sendmoro-linux-amd64.tar.gz": "e986583ac1867d92625c17df1aef8cbbe69ac595988f23c59daf452d0f500834",
-    "sendmoro-installer-linux-amd64.tar.gz": "cd3d680a3311fdc227cefe0c321995bfe7a6e731be229c60e477127dd3cc0597"
+    "sendmoro-linux-amd64.tar.gz": "49e37bb06a4fc12ab150973e6211372c594b9fd8afd274d29a4743aa9f0e248d",
+    "sendmoro-installer-linux-amd64.tar.gz": "8c635fc859d5e5cda0398d40f3c0111bab45f5077746964a400eff41416e8861"
   }
 }

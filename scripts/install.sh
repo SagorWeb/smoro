@@ -27,6 +27,7 @@ TMP_DIR=""
 AUTO_HOSTNAME="${SENDMORO_HOSTNAME:-}"
 AUTO_EMAIL="${ADMIN_EMAIL:-}"
 AUTO_PASSWORD="${ADMIN_PASSWORD:-}"
+UPDATE_HOSTCTL=0
 
 fail() {
   printf '\nSendmoro cannot install on this server.\n  %s\n\nInstall command:\n  %s\n' "$1" "$INSTALL_CMD" >&2
@@ -42,6 +43,10 @@ parse_args() {
   while [ $# -gt 0 ]; do
     case "$1" in
       --as-root)
+        shift
+        ;;
+      --update-hostctl)
+        UPDATE_HOSTCTL=1
         shift
         ;;
       --hostname|-h)
@@ -183,6 +188,29 @@ main() {
 
   [ "$(uname -m)" = "x86_64" ] || fail "Unsupported CPU ($(uname -m)). Sendmoro needs an x86_64 server."
   [ "$(ps -p 1 -o comm= 2>/dev/null)" = "systemd" ] || fail "systemd is not PID 1. Use a normal VPS or dedicated server."
+
+  if [ "$UPDATE_HOSTCTL" -eq 1 ]; then
+    TMP_DIR=$(mktemp -d)
+    trap 'rm -rf "$TMP_DIR"' EXIT
+    echo ">>> Downloading latest checksum-verified Sendmoro hostctl updater..."
+    fetch "${RELEASES}/latest/download/release.json" "$TMP_DIR/release.json" ||
+      fail "Could not download the release manifest from GitHub."
+    local url sha
+    url=$(sed -n "s|.*\"\(${RELEASES}/download/[^\"/]*/${ASSET}\.tar\.gz\)\".*|\1|p" "$TMP_DIR/release.json")
+    sha=$(sed -n "s|.*\"${ASSET}\.tar\.gz\": *\"\([0-9a-f]\{64\}\)\".*|\1|p" "$TMP_DIR/release.json")
+    if [ -z "$url" ] || [ -z "$sha" ]; then
+      fail "The release manifest has no installer download or checksum."
+    fi
+    fetch "$url" "$TMP_DIR/installer.tar.gz" || fail "Could not download the installer from GitHub."
+    echo "${sha}  ${TMP_DIR}/installer.tar.gz" | sha256sum --check --status ||
+      fail "The installer download failed its SHA-256 check."
+    tar -xzf "$TMP_DIR/installer.tar.gz" -C "$TMP_DIR" "$ASSET" || fail "The installer archive is damaged."
+    chmod 0755 "$TMP_DIR/$ASSET"
+    "$TMP_DIR/$ASSET" --install-hostctl || fail "Could not update /usr/local/sbin/sendmoro-hostctl."
+    printf '\n✓ /usr/local/sbin/sendmoro-hostctl is now up to date.\n  Future core Sendmoro updates will keep it synced automatically.\n\n'
+    return 0
+  fi
+
   if [ -e /opt/webmail/bin/webmail-api ] || [ -e /etc/systemd/system/sendmoro-api.service ]; then
     fail "Sendmoro is already installed on this server."
   fi
