@@ -1,24 +1,24 @@
 {
   "version": "v1.0.0",
-  "build_number": 10336,
-  "released_at": "2026-12-10T14:31:58Z",
+  "build_number": 10337,
+  "released_at": "2026-12-11T09:18:19Z",
   "min_webmail_version": "v1.0.0",
-  "changelog": "https://github.com/SagorWeb/smoro/releases/tag/v1.0.0-10336",
+  "changelog": "https://github.com/SagorWeb/smoro/releases/tag/v1.0.0-10337",
   "mandatory": false,
   "clear_cache": false,
   "download": {
     "linux_amd64": {
-      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10336/sendmoro-linux-amd64.tar.gz",
-      "sha256": "486225fa0bcb6e2315f5c426c0e65f50c19a0fb4d2f361b5e06cc8fbba3bcc44",
-      "signature": "045991ca33d34630427265e0b3b8369f95b873109d403f24ef0c1091634bf40ea88cb0d93b8a9eba29c1fd04e1198faa451ea61032ed69272083ab224198df04"
+      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10337/sendmoro-linux-amd64.tar.gz",
+      "sha256": "e79eb4dea4dfa11b052c869f35baf55b22151ec40216168f47d370f047d8ea74",
+      "signature": "974c7ecd973427eba510a0365ac07ba52cb77c4b79de90b0ba2964bac1c24abae7313c40251c9d5f99e89ba9187d08fc237486b473356d0f554bde4756eea50c"
     },
     "installer_linux_amd64": {
-      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10336/sendmoro-installer-linux-amd64.tar.gz",
-      "sha256": "b9a8e69b79e97d911abec8b41455132aa7512890df41e851c727ec4f088ca982"
+      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10337/sendmoro-installer-linux-amd64.tar.gz",
+      "sha256": "732f3c82b82151c9a83b812bf1388ae731a2b01561eb727ce306b7df787da9b7"
     }
   },
   "sha256": {
-    "sendmoro-linux-amd64.tar.gz": "486225fa0bcb6e2315f5c426c0e65f50c19a0fb4d2f361b5e06cc8fbba3bcc44",
-    "sendmoro-installer-linux-amd64.tar.gz": "b9a8e69b79e97d911abec8b41455132aa7512890df41e851c727ec4f088ca982"
+    "sendmoro-linux-amd64.tar.gz": "e79eb4dea4dfa11b052c869f35baf55b22151ec40216168f47d370f047d8ea74",
+    "sendmoro-installer-linux-amd64.tar.gz": "732f3c82b82151c9a83b812bf1388ae731a2b01561eb727ce306b7df787da9b7"
   }
 }
