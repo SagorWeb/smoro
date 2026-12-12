@@ -1,24 +1,24 @@
 {
   "version": "v1.0.0",
-  "build_number": 10346,
-  "released_at": "2026-12-12T01:43:57Z",
+  "build_number": 10347,
+  "released_at": "2026-12-12T19:03:03Z",
   "min_webmail_version": "v1.0.0",
-  "changelog": "https://github.com/SagorWeb/smoro/releases/tag/v1.0.0-10346",
+  "changelog": "https://github.com/SagorWeb/smoro/releases/tag/v1.0.0-10347",
   "mandatory": false,
   "clear_cache": false,
   "download": {
     "linux_amd64": {
-      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10346/sendmoro-linux-amd64.tar.gz",
-      "sha256": "98392a9bbd94cd2259035986d3a1a82474411e1a85b647985f735e3ea39a7c35",
-      "signature": "a260a7331c04a849ad92fd5759bc3cc2e6f09393755e5fa59f25455300b02c034f523a4e59fe7374e4effc64a8f038fa2e1f8dab3000ff5fd293fcc6fbc9780b"
+      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10347/sendmoro-linux-amd64.tar.gz",
+      "sha256": "2981cb62c3d910cb79eb5ac5d6095367e23494778cf04121407635a2e4614bc3",
+      "signature": "cb1847fc6cc0cef244ec5135a480cdb23f479822bdb243e7c1414524e3ef25e17ca18fc2985612a8dd367948cb16fa1c4d169f367724a9c64e2e8829f271ed05"
     },
     "installer_linux_amd64": {
-      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10346/sendmoro-installer-linux-amd64.tar.gz",
-      "sha256": "cecad702129c61325c6fbbfe0f356393b18bddafc98fbd32c5b096405c7f9778"
+      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10347/sendmoro-installer-linux-amd64.tar.gz",
+      "sha256": "0ad0daeb8660bffcd47b3eeb5be5df3917b1a08d5dc32f807dbd9f22a30deffc"
     }
   },
   "sha256": {
-    "sendmoro-linux-amd64.tar.gz": "98392a9bbd94cd2259035986d3a1a82474411e1a85b647985f735e3ea39a7c35",
-    "sendmoro-installer-linux-amd64.tar.gz": "cecad702129c61325c6fbbfe0f356393b18bddafc98fbd32c5b096405c7f9778"
+    "sendmoro-linux-amd64.tar.gz": "2981cb62c3d910cb79eb5ac5d6095367e23494778cf04121407635a2e4614bc3",
+    "sendmoro-installer-linux-amd64.tar.gz": "0ad0daeb8660bffcd47b3eeb5be5df3917b1a08d5dc32f807dbd9f22a30deffc"
   }
 }

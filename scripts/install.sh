@@ -227,6 +227,7 @@ main() {
   TMP_DIR=$(mktemp -d)
   trap 'rm -rf "$TMP_DIR"' EXIT
 
+  echo ">>> Installing Sendmoro constitutes acceptance of the WPH Technologies LLC License, Terms & Privacy Policy (https://sendmoro.com/license · https://sendmoro.com/terms · https://sendmoro.com/privacy)."
   echo ">>> Downloading the Sendmoro installer..."
   fetch "${RELEASES}/latest/download/release.json" "$TMP_DIR/release.json" ||
     fail "Could not download the release manifest from GitHub."
