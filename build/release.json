@@ -1,24 +1,24 @@
 {
   "version": "v1.0.0",
-  "build_number": 10349,
-  "released_at": "2026-12-13T05:14:42Z",
+  "build_number": 10350,
+  "released_at": "2026-12-13T15:46:01Z",
   "min_webmail_version": "v1.0.0",
-  "changelog": "https://github.com/SagorWeb/smoro/releases/tag/v1.0.0-10349",
+  "changelog": "https://github.com/SagorWeb/smoro/releases/tag/v1.0.0-10350",
   "mandatory": false,
   "clear_cache": false,
   "download": {
     "linux_amd64": {
-      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10349/sendmoro-linux-amd64.tar.gz",
-      "sha256": "8e5d1d20dc51f084a71e704ba3168b001963bcab207ea55423187f136336d73c",
-      "signature": "4c63cf0114d44e5fbc9407453bda8a121bcbd63d7af14ed13b427f64047b4b589fc50e7ddff5b7a70f093f0b9c0b598931d6083cccbcc3f8499233980c94f502"
+      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10350/sendmoro-linux-amd64.tar.gz",
+      "sha256": "05512d6469f0fb384edd96d77c59c2f0c7abadd26f9001d873f09cf13a85facd",
+      "signature": "79627115db3a6391ec6969df6f9032024fe7fedd5968fb11560debc935d5a0c0e75d018de3c4889d4fc6a0e89c0458b711d0f6f0670bfb0d357dc42e2d996c06"
     },
     "installer_linux_amd64": {
-      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10349/sendmoro-installer-linux-amd64.tar.gz",
-      "sha256": "a08b58845881126c05fbc3c53223883907d694a5077fa66ef2d6d3ba7234b654"
+      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10350/sendmoro-installer-linux-amd64.tar.gz",
+      "sha256": "39385a2c5f647175b5a8d014fe9c622eb5e8cc07f7e155bf0a934117d010a4a0"
     }
   },
   "sha256": {
-    "sendmoro-linux-amd64.tar.gz": "8e5d1d20dc51f084a71e704ba3168b001963bcab207ea55423187f136336d73c",
-    "sendmoro-installer-linux-amd64.tar.gz": "a08b58845881126c05fbc3c53223883907d694a5077fa66ef2d6d3ba7234b654"
+    "sendmoro-linux-amd64.tar.gz": "05512d6469f0fb384edd96d77c59c2f0c7abadd26f9001d873f09cf13a85facd",
+    "sendmoro-installer-linux-amd64.tar.gz": "39385a2c5f647175b5a8d014fe9c622eb5e8cc07f7e155bf0a934117d010a4a0"
   }
 }
