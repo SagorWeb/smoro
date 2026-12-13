@@ -1,24 +1,24 @@
 {
   "version": "v1.0.0",
-  "build_number": 10348,
-  "released_at": "2026-12-13T04:29:50Z",
+  "build_number": 10349,
+  "released_at": "2026-12-13T05:14:42Z",
   "min_webmail_version": "v1.0.0",
-  "changelog": "https://github.com/SagorWeb/smoro/releases/tag/v1.0.0-10348",
+  "changelog": "https://github.com/SagorWeb/smoro/releases/tag/v1.0.0-10349",
   "mandatory": false,
   "clear_cache": false,
   "download": {
     "linux_amd64": {
-      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10348/sendmoro-linux-amd64.tar.gz",
-      "sha256": "0e26ed6d7e44301f17a3281339f25b260e7e14e85165a956b06ece87b841e783",
-      "signature": "ba74ca58865073601d90a629c830983fc2ea15d3c96dcfa121c1864b14732c20e59069cc585038168eb9fdf994b7db7df187dad337abe1471a413a8efdbb550b"
+      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10349/sendmoro-linux-amd64.tar.gz",
+      "sha256": "8e5d1d20dc51f084a71e704ba3168b001963bcab207ea55423187f136336d73c",
+      "signature": "4c63cf0114d44e5fbc9407453bda8a121bcbd63d7af14ed13b427f64047b4b589fc50e7ddff5b7a70f093f0b9c0b598931d6083cccbcc3f8499233980c94f502"
     },
     "installer_linux_amd64": {
-      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10348/sendmoro-installer-linux-amd64.tar.gz",
-      "sha256": "da9169629367b7144eedde1eebba78e253b06d019a05ff5a38f8629445bfedad"
+      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10349/sendmoro-installer-linux-amd64.tar.gz",
+      "sha256": "a08b58845881126c05fbc3c53223883907d694a5077fa66ef2d6d3ba7234b654"
     }
   },
   "sha256": {
-    "sendmoro-linux-amd64.tar.gz": "0e26ed6d7e44301f17a3281339f25b260e7e14e85165a956b06ece87b841e783",
-    "sendmoro-installer-linux-amd64.tar.gz": "da9169629367b7144eedde1eebba78e253b06d019a05ff5a38f8629445bfedad"
+    "sendmoro-linux-amd64.tar.gz": "8e5d1d20dc51f084a71e704ba3168b001963bcab207ea55423187f136336d73c",
+    "sendmoro-installer-linux-amd64.tar.gz": "a08b58845881126c05fbc3c53223883907d694a5077fa66ef2d6d3ba7234b654"
   }
 }
