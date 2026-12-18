@@ -1,25 +1,25 @@
 {
   "version": "v1.0.0",
-  "build_number": 10351,
-  "released_at": "2026-12-18T09:31:17Z",
+  "build_number": 10352,
+  "released_at": "2026-12-18T12:23:37Z",
   "min_webmail_version": "v1.0.0",
-  "changelog": "https://github.com/SagorWeb/smoro/releases/tag/v1.0.0-10351",
+  "changelog": "https://github.com/SagorWeb/smoro/releases/tag/v1.0.0-10352",
   "mandatory": false,
   "clear_cache": false,
   "download": {
     "linux_amd64": {
-      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10351/sendmoro-linux-amd64.tar.gz",
-      "sha256": "5f6010456f1b87c63bdd01b9d7a3384862c0c5a5b2505868d77dcb9c0a1bbb5d",
-      "signature": "fd4d2ec8760a309994989ab38525c12145499841c17880c0246eb7200714038334d2dee34cefc616176fcf37ad491dfd2e4837c64825c33334b07e1ba6e8bc09"
+      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10352/sendmoro-linux-amd64.tar.gz",
+      "sha256": "fe70f3e8f3f2e2a711a55d9d235798e7e14eaac2ef9d2bae20040a1a0636aa64",
+      "signature": "0b18f7189beeec2c2a363d97f0adb50a68576f48176e83f6329487d85e6c46b336bacd6527351d097957d83f92e6c77aa8cd44e3957f9a12114f221947da1d08"
     },
     "installer_linux_amd64": {
-      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10351/sendmoro-installer-linux-amd64.tar.gz",
-      "sha256": "63e7037daa3a59abfe7865bfa32678729ffd8fb1310ccc29382c9a9296716780",
-      "signature": "651bc4683d1096713af03c2877d64d57764399f08bdc98368fa310e2e9b0a1b0b38db69ca8518ceb83b76d2d0e9fb5abba5db1527182dbdd253493d39b12950c"
+      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10352/sendmoro-installer-linux-amd64.tar.gz",
+      "sha256": "8a50dbeb6a9b11894ec10d617732a0f9dbdbbfe0858881f089039555bb515e4a",
+      "signature": "796e5a406c33d24600aaf091dea7a34123bb67b2875b27ecbd6a3695e13fde65bb678d5d7a1f43e24ee5a234e8b7cacf1f19a589135a0ed7e52c5256172e3a05"
     }
   },
   "sha256": {
-    "sendmoro-linux-amd64.tar.gz": "5f6010456f1b87c63bdd01b9d7a3384862c0c5a5b2505868d77dcb9c0a1bbb5d",
-    "sendmoro-installer-linux-amd64.tar.gz": "63e7037daa3a59abfe7865bfa32678729ffd8fb1310ccc29382c9a9296716780"
+    "sendmoro-linux-amd64.tar.gz": "fe70f3e8f3f2e2a711a55d9d235798e7e14eaac2ef9d2bae20040a1a0636aa64",
+    "sendmoro-installer-linux-amd64.tar.gz": "8a50dbeb6a9b11894ec10d617732a0f9dbdbbfe0858881f089039555bb515e4a"
   }
 }
