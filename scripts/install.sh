@@ -17,6 +17,7 @@ set -euo pipefail
 
 readonly SCRIPT_URL="https://raw.githubusercontent.com/SagorWeb/smoro/main/scripts/install.sh"
 readonly RELEASES="https://github.com/SagorWeb/smoro/releases"
+readonly RELEASE_PUBKEY="9cbc6ce0001e1ea3d1f5bbf5a81ed9daae0b57af3f76768a4eae19a8ac9a89de"
 readonly ASSET="sendmoro-installer-linux-amd64"
 readonly UNIT="sendmoro-installer"
 readonly BIN="/usr/local/sbin/sendmoro-installer"
@@ -37,6 +38,109 @@ fail() {
 fetch() {
   curl --proto '=https' --tlsv1.2 -fsSL --retry 3 --retry-all-errors \
     --connect-timeout 15 --max-time 300 -o "$2" "$1"
+}
+
+verify_installer_signature() {
+  local manifest="$1" archive="$2" work_dir="$3"
+  [[ "$RELEASE_PUBKEY" =~ ^[0-9a-fA-F]{64}$ ]] ||
+    fail "Installer release Ed25519 public key is not configured in install.sh."
+  command -v openssl >/dev/null 2>&1 ||
+    fail "OpenSSL is required to verify the Ed25519 signature of the Sendmoro installer."
+  command -v python3 >/dev/null 2>&1 ||
+    fail "Python 3 is required to parse the signed release manifest."
+
+  python3 - "$manifest" "$archive" "$work_dir" "$RELEASE_PUBKEY" "$RELEASES" "$ASSET" <<'VERIFY_INSTALLER_PY'
+import base64, hashlib, json, os, re, subprocess, sys
+
+manifest_path, archive_path, work_dir, pub_hex, releases_base, asset = sys.argv[1:7]
+with open(manifest_path, "r", encoding="utf-8") as f:
+    doc = json.load(f)
+
+version = str(doc.get("version", "")).strip()
+build_raw = doc.get("build_number")
+released_at = str(doc.get("released_at", "")).strip()
+inst = (doc.get("download") or {}).get("installer_linux_amd64") or {}
+url = str(inst.get("url", "")).strip()
+want_sha = str(inst.get("sha256", "")).strip().lower()
+sig_str = str(inst.get("signature", "")).strip()
+
+if not version or not released_at or isinstance(build_raw, bool) or not isinstance(build_raw, int) or build_raw <= 0:
+    raise SystemExit("release manifest missing valid version, build_number, or released_at")
+expected_prefix = releases_base.rstrip("/") + "/download/"
+expected_suffix = "/" + asset + ".tar.gz"
+if not (url.startswith(expected_prefix) and url.endswith(expected_suffix)):
+    raise SystemExit(f"release manifest installer URL is outside pinned repository: {url}")
+if not re.fullmatch(r"[0-9a-f]{64}", want_sha):
+    raise SystemExit("release manifest missing valid installer SHA-256")
+if not sig_str:
+    raise SystemExit("release manifest missing Ed25519 signature for installer_linux_amd64")
+
+h = hashlib.sha256()
+with open(archive_path, "rb") as f:
+    for chunk in iter(lambda: f.read(1024 * 1024), b""):
+        h.update(chunk)
+got_sha = h.hexdigest().lower()
+if got_sha != want_sha:
+    raise SystemExit(f"installer SHA-256 mismatch (expected {want_sha}, got {got_sha})")
+
+pub_raw = bytes.fromhex(pub_hex)
+if len(pub_raw) != 32:
+    raise SystemExit("invalid Ed25519 public key length")
+try:
+    sig_raw = bytes.fromhex(sig_str)
+except ValueError:
+    sig_raw = base64.b64decode(sig_str, validate=True)
+if len(sig_raw) != 64:
+    raise SystemExit("invalid Ed25519 signature length")
+
+msg = f"sendmoro-installer-v1\n{version}\n{build_raw}\n{released_at}\n{got_sha}".encode("utf-8")
+der_pub = bytes.fromhex("302a300506032b6570032100") + pub_raw
+pub_file = os.path.join(work_dir, "installer-pub.der")
+msg_file = os.path.join(work_dir, "installer-msg.bin")
+sig_file = os.path.join(work_dir, "installer-sig.bin")
+with open(pub_file, "wb") as f:
+    f.write(der_pub)
+with open(msg_file, "wb") as f:
+    f.write(msg)
+with open(sig_file, "wb") as f:
+    f.write(sig_raw)
+
+res = subprocess.run(
+    ["openssl", "pkeyutl", "-verify", "-pubin", "-inkey", pub_file, "-keyform", "DER", "-rawin", "-in", msg_file, "-sigfile", sig_file],
+    capture_output=True, text=True,
+)
+if res.returncode != 0:
+    raise SystemExit(f"Ed25519 installer signature verification failed: {res.stderr.strip() or res.stdout.strip()}")
+VERIFY_INSTALLER_PY
+}
+
+fetch_verified_installer() {
+  local work_dir="$1"
+  command -v python3 >/dev/null 2>&1 ||
+    fail "Python 3 is required to parse the signed release manifest."
+  command -v openssl >/dev/null 2>&1 ||
+    fail "OpenSSL is required to verify the Ed25519 signature of the Sendmoro installer."
+  fetch "${RELEASES}/latest/download/release.json" "${work_dir}/release.json" ||
+    fail "Could not download the release manifest from GitHub."
+
+  local url
+  url=$(python3 - "${work_dir}/release.json" "$RELEASES" "$ASSET" <<'PARSE_URL_PY'
+import json, sys
+manifest_path, releases_base, asset = sys.argv[1:4]
+with open(manifest_path, "r", encoding="utf-8") as f:
+    doc = json.load(f)
+url = str(((doc.get("download") or {}).get("installer_linux_amd64") or {}).get("url", "")).strip()
+if url.startswith(releases_base.rstrip("/") + "/download/") and url.endswith("/" + asset + ".tar.gz"):
+    print(url)
+PARSE_URL_PY
+  ) || true
+  [ -n "$url" ] || fail "The release manifest has no valid installer download URL."
+
+  fetch "$url" "${work_dir}/installer.tar.gz" || fail "Could not download the installer from GitHub."
+  verify_installer_signature "${work_dir}/release.json" "${work_dir}/installer.tar.gz" "$work_dir" ||
+    fail "The installer download failed cryptographic Ed25519 signature verification."
+  tar -xzf "${work_dir}/installer.tar.gz" -C "$work_dir" "$ASSET" || fail "The installer archive is damaged."
+  chmod 0755 "${work_dir}/${ASSET}"
 }
 
 parse_args() {
@@ -192,20 +296,8 @@ main() {
   if [ "$UPDATE_HOSTCTL" -eq 1 ]; then
     TMP_DIR=$(mktemp -d)
     trap 'rm -rf "$TMP_DIR"' EXIT
-    echo ">>> Downloading latest checksum-verified Sendmoro hostctl updater..."
-    fetch "${RELEASES}/latest/download/release.json" "$TMP_DIR/release.json" ||
-      fail "Could not download the release manifest from GitHub."
-    local url sha
-    url=$(sed -n "s|.*\"\(${RELEASES}/download/[^\"/]*/${ASSET}\.tar\.gz\)\".*|\1|p" "$TMP_DIR/release.json")
-    sha=$(sed -n "s|.*\"${ASSET}\.tar\.gz\": *\"\([0-9a-f]\{64\}\)\".*|\1|p" "$TMP_DIR/release.json")
-    if [ -z "$url" ] || [ -z "$sha" ]; then
-      fail "The release manifest has no installer download or checksum."
-    fi
-    fetch "$url" "$TMP_DIR/installer.tar.gz" || fail "Could not download the installer from GitHub."
-    echo "${sha}  ${TMP_DIR}/installer.tar.gz" | sha256sum --check --status ||
-      fail "The installer download failed its SHA-256 check."
-    tar -xzf "$TMP_DIR/installer.tar.gz" -C "$TMP_DIR" "$ASSET" || fail "The installer archive is damaged."
-    chmod 0755 "$TMP_DIR/$ASSET"
+    echo ">>> Downloading latest Ed25519-verified Sendmoro hostctl updater..."
+    fetch_verified_installer "$TMP_DIR"
     "$TMP_DIR/$ASSET" --install-hostctl || fail "Could not update /usr/local/sbin/sendmoro-hostctl."
     printf '\n✓ /usr/local/sbin/sendmoro-hostctl is now up to date.\n  Future core Sendmoro updates will keep it synced automatically.\n\n'
     return 0
@@ -228,19 +320,8 @@ main() {
   trap 'rm -rf "$TMP_DIR"' EXIT
 
   echo ">>> Installing Sendmoro constitutes acceptance of the WPH Technologies LLC License, Terms & Privacy Policy (https://sendmoro.com/license · https://sendmoro.com/terms · https://sendmoro.com/privacy)."
-  echo ">>> Downloading the Sendmoro installer..."
-  fetch "${RELEASES}/latest/download/release.json" "$TMP_DIR/release.json" ||
-    fail "Could not download the release manifest from GitHub."
-  local url sha
-  url=$(sed -n "s|.*\"\(${RELEASES}/download/[^\"/]*/${ASSET}\.tar\.gz\)\".*|\1|p" "$TMP_DIR/release.json")
-  sha=$(sed -n "s|.*\"${ASSET}\.tar\.gz\": *\"\([0-9a-f]\{64\}\)\".*|\1|p" "$TMP_DIR/release.json")
-  if [ -z "$url" ] || [ -z "$sha" ]; then
-    fail "The release manifest has no installer download or checksum."
-  fi
-  fetch "$url" "$TMP_DIR/installer.tar.gz" || fail "Could not download the installer from GitHub."
-  echo "${sha}  ${TMP_DIR}/installer.tar.gz" | sha256sum --check --status ||
-    fail "The installer download failed its SHA-256 check."
-  tar -xzf "$TMP_DIR/installer.tar.gz" -C "$TMP_DIR" "$ASSET" || fail "The installer archive is damaged."
+  echo ">>> Downloading and verifying the Sendmoro installer..."
+  fetch_verified_installer "$TMP_DIR"
   install -m 0755 "$TMP_DIR/$ASSET" "$BIN"
 
   # The installer opens every port when it enables UFW at the end. If UFW is

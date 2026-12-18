@@ -1,24 +1,25 @@
 {
   "version": "v1.0.0",
-  "build_number": 10350,
-  "released_at": "2026-12-13T15:46:01Z",
+  "build_number": 10351,
+  "released_at": "2026-12-18T09:31:17Z",
   "min_webmail_version": "v1.0.0",
-  "changelog": "https://github.com/SagorWeb/smoro/releases/tag/v1.0.0-10350",
+  "changelog": "https://github.com/SagorWeb/smoro/releases/tag/v1.0.0-10351",
   "mandatory": false,
   "clear_cache": false,
   "download": {
     "linux_amd64": {
-      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10350/sendmoro-linux-amd64.tar.gz",
-      "sha256": "05512d6469f0fb384edd96d77c59c2f0c7abadd26f9001d873f09cf13a85facd",
-      "signature": "79627115db3a6391ec6969df6f9032024fe7fedd5968fb11560debc935d5a0c0e75d018de3c4889d4fc6a0e89c0458b711d0f6f0670bfb0d357dc42e2d996c06"
+      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10351/sendmoro-linux-amd64.tar.gz",
+      "sha256": "5f6010456f1b87c63bdd01b9d7a3384862c0c5a5b2505868d77dcb9c0a1bbb5d",
+      "signature": "fd4d2ec8760a309994989ab38525c12145499841c17880c0246eb7200714038334d2dee34cefc616176fcf37ad491dfd2e4837c64825c33334b07e1ba6e8bc09"
     },
     "installer_linux_amd64": {
-      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10350/sendmoro-installer-linux-amd64.tar.gz",
-      "sha256": "39385a2c5f647175b5a8d014fe9c622eb5e8cc07f7e155bf0a934117d010a4a0"
+      "url": "https://github.com/SagorWeb/smoro/releases/download/v1.0.0-10351/sendmoro-installer-linux-amd64.tar.gz",
+      "sha256": "63e7037daa3a59abfe7865bfa32678729ffd8fb1310ccc29382c9a9296716780",
+      "signature": "651bc4683d1096713af03c2877d64d57764399f08bdc98368fa310e2e9b0a1b0b38db69ca8518ceb83b76d2d0e9fb5abba5db1527182dbdd253493d39b12950c"
     }
   },
   "sha256": {
-    "sendmoro-linux-amd64.tar.gz": "05512d6469f0fb384edd96d77c59c2f0c7abadd26f9001d873f09cf13a85facd",
-    "sendmoro-installer-linux-amd64.tar.gz": "39385a2c5f647175b5a8d014fe9c622eb5e8cc07f7e155bf0a934117d010a4a0"
+    "sendmoro-linux-amd64.tar.gz": "5f6010456f1b87c63bdd01b9d7a3384862c0c5a5b2505868d77dcb9c0a1bbb5d",
+    "sendmoro-installer-linux-amd64.tar.gz": "63e7037daa3a59abfe7865bfa32678729ffd8fb1310ccc29382c9a9296716780"
   }
 }
